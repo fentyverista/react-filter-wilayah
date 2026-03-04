@@ -19,6 +19,13 @@ Filter wilayah Provinsi, Kota/Kabupaten, dan Kecamatan
 - Node JS
 - Javascript
 
+# Source Data
+
+- provinces.json
+- regencies.json
+- districts.json
+- indonesia_regions.json (kumpulan provinces.json, regencies.json, districts.json)
+
 # How To Run This Project
 
 1. Pastikan Node.js sudah terintall
